@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Kasha Jewels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header: same on every page -->
+  <header>
+    <a class="logo" href="index.html">
+      <img src="images/logo.png" alt="Kasha Jewels logo">
+      <span>Kasha Jewels<small>Jewelry that completes your look</small></span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Products</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="register.html" class="active">Register / Login</a>
+    </nav>
+  </header>
+
+  <!-- Main content of this page -->
+  <main>
+    <h1>Create your account</h1>
+    <form action="#">
+      <label for="fullname">Full name</label>
+      <input type="text" id="fullname" name="fullname" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" minlength="8" required>
+      <label for="phone">Phone number</label>
+      <input type="tel" id="phone" name="phone" required>
+      <label for="item">Favourite category</label>
+      <select id="item" name="item">
+        <option>Rings</option>
+        <option>Necklaces</option>
+        <option>Earrings</option>
+      </select>
+      <button type="submit">Register</button>
+    </form>
+    <h2>Already registered? Login</h2>
+    <form action="#">
+      <label for="loginemail">Email</label>
+      <input type="email" id="loginemail" name="loginemail" required>
+      <label for="loginpassword">Password</label>
+      <input type="password" id="loginpassword" name="loginpassword" required>
+      <button type="submit">Login</button>
+    </form>
+  </main>
+
+  <!-- Footer: same on every page -->
+  <footer>
+    <p>&copy; 2026 Kasha Jewels. Student project for Applications of ICT.</p>
+  </footer>
+</body>
+</html>
